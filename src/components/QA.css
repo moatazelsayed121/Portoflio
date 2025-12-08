@@ -1,0 +1,36 @@
+.qa-section {
+  padding: 4rem 2rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.qa-background {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.qa-orb {
+  width: 600px;
+  height: 600px;
+  background: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary));
+  position: absolute;
+  bottom: -300px;
+  right: -200px;
+  border-radius: 50%;
+  filter: blur(120px);
+  opacity: 0.2;
+}
+
+.qa-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+.qa-content {
+  display: grid;
+  gap: 3rem;
+}
