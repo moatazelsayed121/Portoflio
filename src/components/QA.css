@@ -1,36 +1,44 @@
 .qa-section {
-  padding: 4rem 2rem;
-  position: relative;
-  overflow: hidden;
-}
-
-.qa-background {
-  position: absolute;
-  inset: 0;
-  z-index: 0;
-  pointer-events: none;
-}
-
-.qa-orb {
-  width: 600px;
-  height: 600px;
-  background: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary));
-  position: absolute;
-  bottom: -300px;
-  right: -200px;
-  border-radius: 50%;
-  filter: blur(120px);
-  opacity: 0.2;
+  padding: 5rem 2rem;
+  border-bottom: 1px solid var(--border-subtle);
 }
 
 .qa-container {
-  max-width: 1000px;
+  max-width: 1200px;
   margin: 0 auto;
-  position: relative;
-  z-index: 1;
+}
+
+.qa-layout {
+  display: grid;
+  grid-template-columns: 340px 1fr;
+  gap: 4rem;
+  align-items: start;
+}
+
+.qa-intro .section-title {
+  margin-bottom: 0.75rem;
+}
+
+.qa-subtitle {
+  font-size: 0.96rem;
+  color: var(--text-secondary);
+  line-height: 1.65;
 }
 
 .qa-content {
-  display: grid;
-  gap: 3rem;
+  display: flex;
+  flex-direction: column;
+}
+
+@media (max-width: 900px) {
+  .qa-layout {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .qa-section {
+    padding: 3.5rem 1.25rem;
+  }
 }

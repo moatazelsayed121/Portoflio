@@ -1,29 +1,48 @@
-.accordion-container {
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
-  width: 100%;
+.accordion-item {
+  border-bottom: 1px solid var(--border-subtle);
 }
 
-.accordion-title {
+.accordion-item:first-child {
+  border-top: 1px solid var(--border-subtle);
+}
+
+.accordion-trigger {
+  width: 100%;
+  background: none;
+  border: none;
+  padding: 1.35rem 0;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  cursor: pointer;
+  gap: 1rem;
+  text-align: left;
+  color: var(--text-primary);
+  font-size: 1.1rem;
+  font-weight: 600;
+  transition: color 0.2s ease;
 }
 
-.accordion-title::after {
-  content: '▼';
-  display: inline-block;
-  transition: transform 0.3s ease;
+.accordion-trigger:hover {
+  color: var(--accent-primary);
 }
 
-.accordion-title.open::after {
+.accordion-chevron {
+  width: 18px;
+  height: 18px;
+  color: var(--text-muted);
+  flex-shrink: 0;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.accordion-item.open .accordion-chevron {
   transform: rotate(180deg);
+  color: var(--accent-primary);
 }
 
 .accordion-content {
+  padding-bottom: 1.5rem;
   color: var(--text-secondary);
+  font-size: 0.96rem;
   line-height: 1.7;
 }
 
@@ -38,16 +57,19 @@
 
 .tech-list li {
   position: relative;
-  padding-left: 1.5rem;
+  padding-left: 1.15rem;
   color: var(--text-secondary);
 }
 
 .tech-list li::before {
-  content: '→';
+  content: '';
   position: absolute;
   left: 0;
-  color: var(--accent-primary);
-  font-weight: bold;
+  top: 0.62rem;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--accent-primary);
 }
 
 .tech-list li strong {
