@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { motion } from 'framer-motion'
+import { personalInfo } from '../data/projects'
 import './Navbar.css'
 
 function Navbar() {
@@ -37,7 +38,7 @@ function Navbar() {
       <div className="navbar-container">
         <Link to="/" className="logo">
           <span className="logo-bracket">&lt;</span>
-          <span className="logo-text">Portfolio</span>
+          <span className="logo-text">{personalInfo.brandName}</span>
           <span className="logo-bracket">/&gt;</span>
         </Link>
         

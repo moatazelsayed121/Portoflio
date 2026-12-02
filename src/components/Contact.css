@@ -168,6 +168,14 @@ a.info-value:hover {
   background: #0A66C2;
 }
 
+.social-icon.email {
+  background: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary));
+}
+
+.social-icon.phone {
+  background: #10b981;
+}
+
 .social-icon.github {
   background: #333;
 }
