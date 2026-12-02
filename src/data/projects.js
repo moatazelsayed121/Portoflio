@@ -6,9 +6,9 @@ export const projects = [
     role: "Senior Full-Stack Software Engineer",
     shortDescription: "Full-stack calendar & scheduling platform shipped across 3+ production releases.",
     fullDescription: "Led and mentored a team of 4 newly onboarded junior engineers through structured code reviews and architecture pairing at Blink22, successfully shipping over 3 production releases on schedule with a React, Node.js, and TypeScript stack.",
-    technologies: ["React", "Node.js", "TypeScript"],
+    technologies: ["NestJS", "Next.js", "DigitalOcean", "PostgreSQL", "TypeScript", "Docker"],
     image: "/images/projects/fajr-calendar.jpg",
-    liveUrl: "",
+    liveUrl: "http://fajrcalendar.com/",
     githubUrl: "",
     year: "2025 – Present"
   },
@@ -19,9 +19,9 @@ export const projects = [
     role: "Senior Full-Stack Software Engineer",
     shortDescription: "AI clinical scribe pipeline automating speech-to-text transcription and medical summaries.",
     fullDescription: "Engineered an AI clinical scribe pipeline enabling physicians to record audio prescriptions, automating speech-to-text transcription and structured clinical summarization, cutting manual documentation time by approximately 50%.",
-    technologies: ["Python", "Flask", "LLM / AI Integration"],
+    technologies: ["Python", "Flask", "LLM / AI Integration", "vanilla JS", "HTML", "CSS", "REST / API Design", "Websockets"],
     image: "/images/projects/robin-ai.jpg",
-    liveUrl: "",
+    liveUrl: "https://scriberobin.ai/",
     githubUrl: "",
     year: "2025"
   },
@@ -32,7 +32,7 @@ export const projects = [
     role: "Full-Stack Software Engineer",
     shortDescription: "WCAG 2.1 AA compliant React & TypeScript UI library adopted by 12,000+ engineers.",
     fullDescription: "Refactored and modernized 10+ core legacy UI library components adopted by 12,000+ internal software engineers at Goldman Sachs, elevating user experience with updated layouts, expanded capabilities, and full WCAG 2.1 AA compliance via semantic ARIA roles and keyboard navigation.",
-    technologies: ["React", "TypeScript", "WCAG 2.1 AA", "ARIA"],
+    technologies: ["React", "TypeScript", "NestJS", "AWS", "Cypress", "REST / API Design", "React Testing Library"],
     image: "/images/projects/enterprise-ui-toolkit.jpg",
     liveUrl: "",
     githubUrl: "",
@@ -45,7 +45,7 @@ export const projects = [
     role: "Full-Stack Software Engineer",
     shortDescription: "Secure enterprise web portal serving 45,000+ internal users for HR & records workflows.",
     fullDescription: "Engineered and deployed a secure internal web portal at Goldman Sachs streamlining employee records management and administrative workflows for 45,000+ internal users.",
-    technologies: ["React", "TypeScript"],
+    technologies: ["React", "TypeScript", "REST / API Design", "React Testing Library"],
     image: "/images/projects/employee-platform.jpg",
     liveUrl: "",
     githubUrl: "",
@@ -62,7 +62,7 @@ export const projects = [
     image: "/images/projects/careem-bus-portal.jpg",
     liveUrl: "",
     githubUrl: "",
-    year: "2019 – 2021"
+    year: "2019"
   },
   {
     id: 6,
@@ -71,7 +71,7 @@ export const projects = [
     role: "Full-Stack Software Engineer",
     shortDescription: "Relational database schema & RESTful API indexing financial data for millions of companies.",
     fullDescription: "Architected the relational database schema and RESTful API layer from scratch, supporting thousands of active investors and indexing financial data and investment records for millions of companies.",
-    technologies: ["React", "Node.js", "TypeScript", "AWS", "PostgreSQL"],
+    technologies: ["React", "Node.js", "TypeScript", "AWS", "PostgreSQL", "REST / API Design", "SQL", "ElasticSearch", "Unit Testing"],
     image: "/images/projects/atlas-investment.jpg",
     liveUrl: "",
     githubUrl: "",
@@ -124,7 +124,7 @@ export const projects = [
     shortDescription: "Slack recognition bot, AWS-hosted leaderboard, Alexa skill, and React web portal.",
     fullDescription: "Modernized an internal Slack recognition bot with an AWS-hosted leaderboard and custom Alexa skill used by over 200 employees, while maintaining and shipping new features for the DCFS React web portal.",
     technologies: ["React", "Node.js", "AWS", "Slack API", "Alexa Skill"],
-    image: "", // Placeholder: add photo at /images/projects/plusplus-bot.jpg
+    image: "",
     liveUrl: "",
     githubUrl: "",
     year: "2019 – 2021"
@@ -137,7 +137,7 @@ export const projects = [
     shortDescription: "Native Android app syncing auto-scrolling lyrics with live front-camera video recording.",
     fullDescription: "Built a native Android media application in Java synchronizing auto-scrolling lyrics with simultaneous front-camera video recording and real-time local video rendering.",
     technologies: ["Android", "Java", "Media & Video"],
-    image: "", // Placeholder: add photo at /images/projects/concert-karaoke.jpg
+    image: "",
     liveUrl: "",
     githubUrl: "",
     year: "2017 – 2018"
@@ -150,7 +150,7 @@ export const projects = [
     shortDescription: "Concurrent real-time agent-customer live support chat portal and REST APIs.",
     fullDescription: "Developed backend REST APIs in Ruby on Rails and a responsive HTML5/CSS3 web interface for a live customer support assistant, enabling concurrent real-time agent-customer chat sessions.",
     technologies: ["Ruby on Rails", "HTML5", "CSS3", "REST APIs"],
-    image: "", // Placeholder: add photo at /images/projects/live-chat-portal.jpg
+    image: "",
     liveUrl: "",
     githubUrl: "",
     year: "2017 – 2018"
@@ -163,7 +163,7 @@ export const projects = [
     shortDescription: "Serverless Firebase backend with real-time APIs & language-pair matching for mobile.",
     fullDescription: "Architected a serverless Firebase backend in Node.js providing real-time APIs and automated language-pair matching logic for a mobile language-exchange application.",
     technologies: ["Node.js", "Firebase", "Serverless"],
-    image: "", // Placeholder: add photo at /images/projects/lingo-app.jpg
+    image: "",
     liveUrl: "",
     githubUrl: "",
     year: "Freelance"
@@ -176,7 +176,7 @@ export const projects = [
     shortDescription: "Full-stack travel management app to plan and share multi-city international itineraries.",
     fullDescription: "Developed a full-stack travel management web application using React and Node.js enabling users to plan, organize, and share multi-city international trip itineraries.",
     technologies: ["React", "Node.js"],
-    image: "", // Placeholder: add photo at /images/projects/tripo-travel.jpg
+    image: "",
     liveUrl: "",
     githubUrl: "",
     year: "Freelance"
@@ -189,7 +189,7 @@ export const projects = [
     shortDescription: "Full-stack e-commerce marketplace with Ruby on Rails APIs and a React storefront.",
     fullDescription: "Built a full-stack e-commerce marketplace featuring Ruby on Rails backend APIs and a React storefront supporting product catalog browsing and shopping cart workflows.",
     technologies: ["React", "Ruby on Rails", "E-Commerce"],
-    image: "", // Placeholder: add photo at /images/projects/asala-mall.jpg
+    image: "",
     liveUrl: "",
     githubUrl: "",
     year: "Freelance"
@@ -202,7 +202,7 @@ export const projects = [
     shortDescription: "Community Q&A web app with threaded discussions, upvoting, and moderation tools.",
     fullDescription: "Engineered a community Q&A web application in Ruby on Rails featuring threaded discussions, upvoting, and content moderation tools tailored for university students.",
     technologies: ["Ruby on Rails", "PostgreSQL", "HTML5", "CSS3"],
-    image: "", // Placeholder: add photo at /images/projects/student-qa.jpg
+    image: "",
     liveUrl: "",
     githubUrl: "",
     year: "Freelance"
